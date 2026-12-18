@@ -40,10 +40,10 @@ Polymath. Researcher. Generalist. Builder. Strategist. Operator. Transformation 
 
 ### Open Source Projects
 
-- [**deep-learn**](https://github.com/shubhambhatnagar/deep-learn) — AI tutor agent skill for Claude Code and SKILL.md agents, with hand-drawn diagrams, Socratic why-ladders, the Feynman technique, active recall quizzes, and a visual mind map.
-- [**revloop**](https://github.com/shubhambhatnagar/revloop) — Shared context store for GTM teams and their AI agents, with outcome measurement built in. Python, SQLite, and an MCP server.
-- [**macctl**](https://github.com/shubhambhatnagar/macctl) — Ultra-fast macOS automation daemon and MCP server for agentic LLM control.
-- [**gmail-clipper-obsidian**](https://github.com/shubhambhatnagar/gmail-clipper-obsidian) — Chrome extension to clip Gmail emails to Obsidian in rich Markdown, preserving images, formatting, and threads.
+- [**deep-learn**](https://github.com/shbhatnagar/deep-learn) — AI tutor agent skill for Claude Code and SKILL.md agents, with hand-drawn diagrams, Socratic why-ladders, the Feynman technique, active recall quizzes, and a visual mind map.
+- [**revloop**](https://github.com/shbhatnagar/revloop) — Shared context store for GTM teams and their AI agents, with outcome measurement built in. Python, SQLite, and an MCP server.
+- [**macctl**](https://github.com/shbhatnagar/macctl) — Ultra-fast macOS automation daemon and MCP server for agentic LLM control.
+- [**gmail-clipper-obsidian**](https://github.com/shbhatnagar/gmail-clipper-obsidian) — Chrome extension to clip Gmail emails to Obsidian in rich Markdown, preserving images, formatting, and threads.
 
 ---
 
